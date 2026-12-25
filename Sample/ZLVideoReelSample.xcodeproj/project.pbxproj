@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A72FCE08046C7041DA3192C /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2E5FF89A161AB7B279109D10 /* Localizable.strings */; };
+		3010BC31429E3A3AE11B010C /* SampleStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB4C9F963304A7E048B662F /* SampleStrings.swift */; };
+		31A5CF5C5239400DC190BA46 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C824D454A67F1C2893C86095 /* MainViewController.swift */; };
+		3391AA2944D189FC98EBB013 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEE1AF9A8E356DF99D47F11E /* AppDelegate.swift */; };
+		494537681037BBCC195270B3 /* DemoFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9838F7E92DBD2AF34C4DD9FC /* DemoFeed.swift */; };
+		58CC43E19771789C3EABBBEE /* DemoReelCallbacks.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3883E7E927E44AE00FBEC02 /* DemoReelCallbacks.swift */; };
+		6D1A66392E03CA669D1BACD1 /* DemoPanelViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2841D8B11F96A6A5C12BF51E /* DemoPanelViews.swift */; };
+		758FBAA78146ECD40B7F78F6 /* ZLVideoReel in Frameworks */ = {isa = PBXBuildFile; productRef = EDBA8E876E3574A5BEB16551 /* ZLVideoReel */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1EB4C9F963304A7E048B662F /* SampleStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleStrings.swift; sourceTree = "<group>"; };
+		2841D8B11F96A6A5C12BF51E /* DemoPanelViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoPanelViews.swift; sourceTree = "<group>"; };
+		8E4A433F867530049F1AB553 /* ZLVideoReelSample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ZLVideoReelSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9838F7E92DBD2AF34C4DD9FC /* DemoFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoFeed.swift; sourceTree = "<group>"; };
+		B3883E7E927E44AE00FBEC02 /* DemoReelCallbacks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoReelCallbacks.swift; sourceTree = "<group>"; };
+		C824D454A67F1C2893C86095 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		F21973F129167D91B56F69EC /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		F2AD10C5574DA7A6D8063799 /* zlreel-ios */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "zlreel-ios"; path = ..; sourceTree = SOURCE_ROOT; };
+		FD091E6BA211192A8881BC12 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FEE1AF9A8E356DF99D47F11E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5D395DF849398C7CBE41797B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				758FBAA78146ECD40B7F78F6 /* ZLVideoReel in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1EB0CB8E8C1B711016EFC6A2 /* ZLVideoReelSample */ = {
+			isa = PBXGroup;
+			children = (
+				FEE1AF9A8E356DF99D47F11E /* AppDelegate.swift */,
+				9838F7E92DBD2AF34C4DD9FC /* DemoFeed.swift */,
+				2841D8B11F96A6A5C12BF51E /* DemoPanelViews.swift */,
+				B3883E7E927E44AE00FBEC02 /* DemoReelCallbacks.swift */,
+				C824D454A67F1C2893C86095 /* MainViewController.swift */,
+				1EB4C9F963304A7E048B662F /* SampleStrings.swift */,
+				B4CCA944461886CD3164EF31 /* Resources */,
+			);
+			path = ZLVideoReelSample;
+			sourceTree = "<group>";
+		};
+		5BB3F1BC61082F35E8FB4A7C = {
+			isa = PBXGroup;
+			children = (
+				B8A18E6C14C2D0AD3B374B62 /* Packages */,
+				1EB0CB8E8C1B711016EFC6A2 /* ZLVideoReelSample */,
+				B0C95857214C0029E11A6EB1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B0C95857214C0029E11A6EB1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8E4A433F867530049F1AB553 /* ZLVideoReelSample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B4CCA944461886CD3164EF31 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2E5FF89A161AB7B279109D10 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B8A18E6C14C2D0AD3B374B62 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				F2AD10C5574DA7A6D8063799 /* zlreel-ios */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B106B21B8AA9DD5453FB592A /* ZLVideoReelSample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E952F0402B1BAECEED3789B4 /* Build configuration list for PBXNativeTarget "ZLVideoReelSample" */;
+			buildPhases = (
+				9D3C3B275757DC03CE893540 /* Sources */,
+				FDCA5219DB94992B532F317E /* Resources */,
+				5D395DF849398C7CBE41797B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZLVideoReelSample;
+			packageProductDependencies = (
+				EDBA8E876E3574A5BEB16551 /* ZLVideoReel */,
+			);
+			productName = ZLVideoReelSample;
+			productReference = 8E4A433F867530049F1AB553 /* ZLVideoReelSample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		92AA8A0D54D2B31E03B83F00 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B106B21B8AA9DD5453FB592A = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3726FDE4603866CDC83F434D /* Build configuration list for PBXProject "ZLVideoReelSample" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 5BB3F1BC61082F35E8FB4A7C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2D8CCDCF6A15E628D5ED58FA /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B0C95857214C0029E11A6EB1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B106B21B8AA9DD5453FB592A /* ZLVideoReelSample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FDCA5219DB94992B532F317E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A72FCE08046C7041DA3192C /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9D3C3B275757DC03CE893540 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3391AA2944D189FC98EBB013 /* AppDelegate.swift in Sources */,
+				494537681037BBCC195270B3 /* DemoFeed.swift in Sources */,
+				6D1A66392E03CA669D1BACD1 /* DemoPanelViews.swift in Sources */,
+				58CC43E19771789C3EABBBEE /* DemoReelCallbacks.swift in Sources */,
+				31A5CF5C5239400DC190BA46 /* MainViewController.swift in Sources */,
+				3010BC31429E3A3AE11B010C /* SampleStrings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		2E5FF89A161AB7B279109D10 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FD091E6BA211192A8881BC12 /* en */,
+				F21973F129167D91B56F69EC /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1BCE9509E1EADF53EACE3979 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ZLVideoReel;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.zlvideoreel.sample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C82FD6D4950C5B92D3117B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ZLVideoReel;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.zlvideoreel.sample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		40610B35C43D9A0CA4AC54C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E618B3C1DE0B6A9FD6A28AA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3726FDE4603866CDC83F434D /* Build configuration list for PBXProject "ZLVideoReelSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E618B3C1DE0B6A9FD6A28AA4 /* Debug */,
+				40610B35C43D9A0CA4AC54C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E952F0402B1BAECEED3789B4 /* Build configuration list for PBXNativeTarget "ZLVideoReelSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BCE9509E1EADF53EACE3979 /* Debug */,
+				1C82FD6D4950C5B92D3117B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2D8CCDCF6A15E628D5ED58FA /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EDBA8E876E3574A5BEB16551 /* ZLVideoReel */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ZLVideoReel;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 92AA8A0D54D2B31E03B83F00 /* Project object */;
+}
