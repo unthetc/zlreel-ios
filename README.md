@@ -92,7 +92,7 @@ Map your domain models to `ZLVideoReelItem` in the app layer; keep network, feed
 Add the local package (or a Git URL) and link the `ZLVideoReel` product:
 
 ```swift
-.package(url: "https://github.com/unthetc/zlreel-ios.git", from: "0.1.0")
+.package(url: "https://github.com/unthetc/zlreel-ios.git", exact: "0.1.0")
 ```
 
 ## Sample
